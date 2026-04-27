@@ -146,6 +146,6 @@ If you want someone who thinks in systems, designs for failure, and operates lik
 
 ---
 
-© {{YEAR}} Charles Cantrell Jr. All rights reserved.  
+© {2026} Charles Cantrell Jr. All rights reserved.  
 Contact: `ron@cantrelloffice.cloud` · `+1 (843) 330-6769`  
 Schedule: [Book a meeting](https://outlook.office.com/bookwithme/user/5296030d77ba4d35bb23e728c3b6556e@cantrelloffice.cloud?anonymous&ep=plink)
